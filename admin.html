@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin • OAB REVOADARJ S6</title>
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">🛡️</span>
+      <span class="brand-title">Painel Administrativo</span>
+    </div>
+    <div class="header-actions">
+      <a class="btn subtle" href="/">Voltar</a>
+      <button id="logoutBtn" class="btn subtle">Sair</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h1 class="panel-title">Usuários</h1>
+      <div id="usersList" class="grid"></div>
+    </section>
+
+    <section class="panel">
+      <h1 class="panel-title">Webhooks</h1>
+      <div id="webhooksForm" class="grid"></div>
+      <button id="saveWebhooksBtn" class="btn primary" style="margin-top:16px">Salvar Webhooks</button>
+    </section>
+
+    <section class="panel">
+      <h1 class="panel-title">Logs</h1>
+      <div id="logsList"></div>
+    </section>
+  </main>
+
+  <div id="toastContainer" class="toast-container"></div>
+
+  <script src="scripts/toast.js"></script>
+  <script src="scripts/admin.js"></script>
+</body>
+</html>

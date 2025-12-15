@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Status de Acesso • OAB REVOADARJ S6</title>
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">⚖️</span>
+      <span class="brand-title">OAB REVOADARJ S6</span>
+    </div>
+    <div class="header-actions">
+      <a class="btn subtle" href="/">Início</a>
+      <button id="logoutBtn" class="btn subtle">Sair</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="pendingSection" class="panel panel-center hidden">
+      <h1 class="panel-title">Acesso solicitado</h1>
+      <p class="panel-text">Seu acesso foi solicitado. Aguarde a aprovação de um administrador da OAB.</p>
+      <div class="spinner" style="margin-top:12px"></div>
+    </section>
+    <section id="deniedSection" class="panel panel-center hidden">
+      <h1 class="panel-title">Acesso negado</h1>
+      <p class="panel-text">Seu acesso foi negado por um administrador. Em caso de dúvidas, entre em contato.</p>
+    </section>
+  </main>
+
+  <div id="toastContainer" class="toast-container"></div>
+
+  <script src="scripts/toast.js"></script>
+  <script src="scripts/status.js"></script>
+</body>
+</html>
